@@ -1,0 +1,27 @@
+# Core desktop UI & animation
+PySide6>=6.7.0
+
+# Google Gemini API (official SDK)
+google-genai>=1.10.0
+
+# Audio capture & numerical processing
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Speech-to-Text (local offline Whisper - supports English & Hinglish)
+faster-whisper>=1.0.3
+
+# Optional lightweight fallback STT (Google Web Speech API)
+SpeechRecognition>=3.10.4
+
+# Offline Text-to-Speech
+pyttsx3>=2.90
+
+# Safe mathematical validation (no eval)
+sympy>=1.13.0
+
+# Secure credential storage (Windows Credential Manager)
+keyring>=25.0.0
+
+# Packaging (optional Windows .exe build)
+pyinstaller>=6.10.0

@@ -1,0 +1,25 @@
+{
+  "characters": [
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "species": "Cloud Cat",
+      "renderer": "vector",
+      "features": ["twitching ears", "curled tail", "whiskers", "collar bell"]
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "species": "Sky Bot",
+      "renderer": "vector",
+      "features": ["bouncing antenna", "glowing visor face", "side audio pods"]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "species": "Star Fox",
+      "renderer": "vector",
+      "features": ["fluffy tipped ears", "cheek tufts", "swaying bushy tail", "forehead star"]
+    }
+  ]
+}

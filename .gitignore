@@ -1,0 +1,24 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local runtime data & logs (never commit secrets or user data)
+.data/
+*.dpapi
+config.json
+*.log
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Test / IDE temp artifacts
+tests/_*_preview.png
+.pytest_cache/
+.vscode/
+.idea/

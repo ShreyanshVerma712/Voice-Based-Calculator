@@ -1,0 +1,13 @@
+{
+  "states": {
+    "idle": { "fps": 30, "description": "Gentle floating, breathing, natural blinking, occasional look-around" },
+    "hover": { "fps": 50, "description": "Perky alert smile and rosy blush when mouse hovers near" },
+    "listening": { "fps": 50, "description": "Wide attentive eyes, pulsing sound-wave halo, floating mic badge" },
+    "thinking": { "fps": 50, "description": "Upward curious gaze with orbiting pastel thought dots" },
+    "speaking": { "fps": 50, "description": "Rhythmic mouth animation with side sound arcs" },
+    "happy": { "fps": 50, "description": "Bouncy celebratory jump with crescent eyes and golden sparkles" },
+    "error": { "fps": 50, "description": "Cute confused wiggle with floating question badge" },
+    "sleeping": { "fps": 18, "description": "Peaceful closed eyes, slow deep breathing, drifting Zzz" },
+    "waving": { "fps": 50, "description": "Cheerful raised paw wave with subtle sparkle lines" }
+  }
+}
